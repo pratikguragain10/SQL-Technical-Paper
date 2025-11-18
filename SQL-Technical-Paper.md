@@ -2,8 +2,8 @@
 
 ## Introduction
 
-- A database is a structured, electronic collection of data designed for easy storage, retrieval, and management.
-- This paper introduces core database concepts with simple and real-life examples.
+- Structured query language (SQL) is a programming language for storing and processing information in a relational database.
+- This paper introduces core SQL concepts as a format of technical paper alongside some simple and real-life examples.
 
 ---
 
@@ -195,3 +195,11 @@ Banks use triggers to track all account balance changes.
 ## Conclusion
 
 These foundational concepts form the core of how databases operate. Mastering them enables building reliable, scalable, and efficient systems. As you progress, hands-on practice will strengthen your understanding and intuition.
+
+---
+
+## References
+
+- https://aws.amazon.com/what-is/sql/
+- https://www.w3schools.com/sql/sql_intro.asp
+- https://www.databricks.com/glossary/acid-transactions
